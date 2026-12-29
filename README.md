@@ -2,6 +2,10 @@
 
 *暂态拓扑 · Interactive installation for three screens, a camera and sound*
 
+![An obscured reflection in blue, a group chat with code and a moving study, and a field of linked white mechanisms.](docs/stills/three-screens.jpg)
+
+*The three screens during a studio run, 13 December 2026.*
+
 A visitor stands in front of a mirror. On a smaller screen, six voices begin discussing what they see. By the time they agree on a drawing, the face has disappeared. A mechanism takes its place.
 
 The drawing runs alone for a few seconds. Then it enters a field of other drawings, where a joint may have to wait for a signal from a stranger before it can move. The visitor can walk away. The mechanism keeps negotiating its place.
@@ -16,6 +20,20 @@ The drawing runs alone for a few seconds. Then it enters a field of other drawin
 
 The title refers to the short life of each arrangement. What survives a face is a set of relations. Even those relations last only until the next arrival changes them.
 
+## One drawing, from B to C
+
+<p align="center">
+  <img src="docs/stills/landmarks.jpg" width="32%" alt="White points mark the brows, eyes, nose and mouth.">
+  <img src="docs/stills/collapse.jpg" width="32%" alt="Lines cross the fading face as points from different features converge.">
+  <img src="docs/stills/mechanism.jpg" width="32%" alt="The points open out into a tilted mesh with two bright pivots.">
+</p>
+
+*Screen B · Study 115, over 2.3 seconds.* Points from different parts of the face meet. The outline fades, leaving a set of joints that can move together.
+
+![A bright mesh enters from the lower left, linked by an angular line to the mechanisms already on screen.](docs/stills/assembly.jpg)
+
+*Screen C · Eighteen seconds later.* The same mesh enters at the lower left. A line now runs from one of its joints to another drawing.
+
 ## Inside the work
 
 - [Measurement](public/mirror-runtime/measurements.js) and [formation](src/screens/face-formation.js) connect the observed face to the drawing. With a complete 478-point observation, 22 selected points collapse into 11 mechanical joints.
@@ -29,4 +47,4 @@ The installation runs locally. The conversation and exhibition interface retain 
 
 This repository documents the artwork for public viewing. **All rights reserved** for the original code, documentation and artistic material. Please obtain written permission before reuse or exhibition. See the [rights notice](LICENSE) and [third-party components](docs/THIRD_PARTY.md).
 
-The public source excludes visitor records, recordings, private production notes and several local runtime assets. It does not contain a complete exhibition build.
+The public source excludes visitor records, full recordings, private production notes and several local runtime assets. It does not contain a complete exhibition build.

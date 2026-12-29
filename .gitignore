@@ -28,6 +28,13 @@
 /docs/*
 !/docs/INSTALLATION.md
 !/docs/THIRD_PARTY.md
+!/docs/stills/
+/docs/stills/*
+!/docs/stills/three-screens.jpg
+!/docs/stills/landmarks.jpg
+!/docs/stills/collapse.jpg
+!/docs/stills/mechanism.jpg
+!/docs/stills/assembly.jpg
 /benchmark/*.md
 /src/mirror/README.md
 /src/runtime/README.md
