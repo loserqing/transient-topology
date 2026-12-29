@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f2efe7"><title>暂态拓扑 · 总控</title></head>
+<body><main class="control-room">
+  <header class="masthead"><div><p class="eyebrow">TRANSIENT TOPOLOGY</p><h1>暂态拓扑 <span>总控</span></h1></div><span id="connection" class="connection">连接中</span></header>
+  <section class="run-state"><div><div class="state-kicker"><span class="state-dot" id="state-dot"></span><span id="state-kicker">本地系统</span></div><h2 id="phase">正在连接</h2><p id="phase-note">三个画面，共同形成一个持续运行的系统。</p></div><button id="toggle" class="primary" disabled>暂停接纳</button></section>
+  <section class="screen-grid" id="screens" aria-label="展览画面"></section>
+  <section class="sound-control" aria-label="展览声音"><div><h2 id="sound-status" role="status">声音尚未启用</h2><p id="sound-note">开场启用一次，保留此总控页即可。音量使用系统音量调节。</p></div><div class="sound-actions"><button id="sound-toggle" aria-pressed="false">启用声音</button><button id="sound-test" disabled>试听声音</button><button id="plate-test" disabled>折片试音</button><button id="plate-split" disabled aria-pressed="false">折片分轨：关</button></div></section>
+  <div class="notice" id="notice" role="status" hidden></div>
+  <section class="activity"><div class="activity-heading"><h2>正在发生</h2><p><strong id="resident-count">0</strong> 个体在场 <span>·</span> <strong id="completed-count">0</strong> 次观察</p></div><div id="roles" class="roles"></div><p id="latest" class="latest">讨论与画布自行推进。</p></section>
+  <section class="maintenance"><details><summary>运行与维护</summary><div class="maintenance-body"><p class="maintenance-note">采样与性能自动管理。开发阶段，每次启动系统从空画布开始。</p><div id="health" class="health"></div><div class="maintenance-actions"><button id="camera-retry">重新连接摄像头</button><button id="cancel">结束当前创作</button><button id="system-toggle">停止系统</button><a href="/api/export" class="button" download>导出作品记录</a><button id="reset" class="quiet">保存并新建展场</button></div></div></details></section>
+  <footer><span>观察 → 议论 → 生成</span><span>本地计算 · 自动调度</span></footer>
+</main><script type="module" src="/src/screens/admin.js"></script></body>
+</html>

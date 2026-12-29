@@ -1,0 +1,48 @@
+// n and solo count the retained residents after any eviction.
+// linked means at least one edge joins two retained residents.
+function eligible(n: UInt8, solo: UInt8, lastSolo: Bool, linked: Bool) -> Bool
+    requires n <= 17 and solo <= n
+    ensures result == (
+        linked and lastSolo == false
+        and 6 * (solo + 1) <= n + 1
+    )
+    terminates
+{
+    if lastSolo or linked == false { return false }
+    if n < 5 { return false }
+    if n < 11 { return solo < 1 }
+    if n < 17 { return solo < 2 }
+    solo < 3
+}
+
+// A voluntary independent arrival at capacity retires the oldest resident.
+function decide(n: UInt8, solo: UInt8, oldestSolo: Bool, lastSolo: Bool, linked: Bool) -> Bool
+    requires n <= 18 and solo <= n
+    requires n != 18 or ((oldestSolo and solo > 0) or (oldestSolo == false and solo < 18))
+    ensures result == (linked and lastSolo == false and (
+        (n < 18 and 6 * (solo + 1) <= n + 1) or
+        (n == 18 and oldestSolo and 6 * solo <= 18) or
+        (n == 18 and oldestSolo == false and 6 * (solo + 1) <= 18)))
+    terminates
+{
+    if n < 18 { return eligible(n, solo, lastSolo, linked) }
+    if oldestSolo { return eligible(17, solo - 1, lastSolo, linked) }
+    eligible(17, solo, lastSolo, linked)
+}
+
+function main() -> UInt8 effects { read_stdin, write_stdout } {
+    let n = read_byte()
+    let solo = read_byte()
+    let oldest = read_byte()
+    let last = read_byte()
+    let edge = read_byte()
+    if n > 18 or solo > n or oldest > 1 or last > 1 or edge > 1 { return 2 }
+    if read_byte() != 256 { return 2 }
+    if n == 18 and ((oldest == 1 and solo == 0) or (oldest == 0 and solo == 18)) { return 2 }
+    if decide(UInt8(n), UInt8(solo), oldest == 1, last == 1, edge == 1) {
+        write_byte('1')
+    } else {
+        write_byte('0')
+    }
+    0
+}

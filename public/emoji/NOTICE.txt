@@ -1,0 +1,32 @@
+WeChat emoji sprite used for this local installation prototype.
+
+Source repository: https://github.com/wechat-miniprogram/miniprogram-component-plus
+Pinned revision: d39182dd0df7002020bc93e669d137d74ce56f4e
+Original image: docs/img/emoji-sprite.png
+Image URL: https://github.com/wechat-miniprogram/miniprogram-component-plus/blob/d39182dd0df7002020bc93e669d137d74ce56f4e/docs/img/emoji-sprite.png
+Git blob: 672c895b129a34df2be5fd54de9421b61e2481e6
+SHA-256: a79df3f4f8cc58ad11a3b93ebdc8d08b053fa6efd1e511552a215c493cea6594
+Unmodified PNG: 724 x 658 pixels, 616827 bytes.
+
+Token names and image coordinates were checked against these files in the
+same pinned revision:
+  src/emoji/emoji_data.ts
+  src/emoji/emoji_positon.less
+Every supported image occupies 64 x 64 pixels:
+  [微笑] smiley_0    x=132 y=132
+  [捂脸] e2_05       x=0   y=66
+  [机智] e2_06       x=66  y=66
+  [OK]   smiley_89   x=66  y=594
+  [汗]   smiley_315  x=264 y=330
+  [偷笑] smiley_20   x=0   y=264
+[裂开] is absent in this version and is left as literal text.
+
+The repository contains an MIT software license, but this notice does not
+claim that license grants rights to the emoji images. The upstream project
+subsequently removed its emoji component in commit
+2aad739689acf4ed19066ce171f2e17d7c62c4ba, with the message:
+"fix: remove emoji owing to brand authroization".
+https://github.com/wechat-miniprogram/miniprogram-component-plus/commit/2aad739689acf4ed19066ce171f2e17d7c62c4ba
+
+Image rights have not been confirmed by the repository's MIT license.
+No commercial permission or broader license is represented here.

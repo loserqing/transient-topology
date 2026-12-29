@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080a0b"><title>暂态拓扑 · 基础小样图鉴</title></head>
+<body>
+  <header class="masthead"><a href="/composition.html?count=12">暂态拓扑 <span>TRANSIENT TOPOLOGY</span></a><span class="edition">构形档案 / 01</span></header>
+  <section class="intro"><div><p class="eyebrow">SPECIMEN ATLAS</p><h1 id="catalog-title">基础小样</h1><p class="lead" id="catalog-lead">点击任一小样，放大观察它的机械运动。</p><p class="note">统一基准参数 · 无人像变形 · 无附加操作。实际生成还会加入观测与编排。</p></div><div class="actions"><button id="tour">逐个播放 <span>↗</span></button><button id="pause" aria-pressed="false">暂停动态</button><button id="export">下载总览图 <span>↓</span></button></div></section>
+  <nav id="family-nav" aria-label="按家族筛选"></nav>
+  <main id="catalog" aria-label="全部基础小样"><p class="loading" role="status">正在载入构形…</p></main>
+  <footer><span id="status" role="status"></span><span>只有可见小样播放 · 不调用摄像头或模型</span></footer>
+  <dialog id="viewer" aria-labelledby="viewer-title"><div class="viewer-heading"><span id="viewer-index"></span><button id="close" autofocus aria-label="关闭放大预览">×</button></div><div class="viewer-grid"><canvas id="large-canvas" width="900" height="900" aria-label="放大的动态小样"></canvas><div class="viewer-copy"><p class="eyebrow" id="viewer-family"></p><h2 id="viewer-title"></h2><p id="viewer-description"></p><p id="viewer-facts"></p><details><summary>结构程序</summary><pre id="viewer-code"></pre></details><div class="viewer-controls"><button id="previous" aria-label="上一个小样">←</button><button id="viewer-play">暂停</button><button id="next" aria-label="下一个小样">→</button></div><button id="auto" class="text-button">自动换下一个：关闭</button><p class="key-note">← → 切换 · Esc 关闭</p></div></div></dialog>
+  <script type="module" src="/src/specimens.js"></script>
+</body></html>

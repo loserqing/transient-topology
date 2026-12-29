@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f2efe7" />
+    <title>暂态拓扑 · C 屏研究</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="masthead">
+        <div class="identity"><span class="screen-mark">C</span><div><h1>暂态拓扑</h1><p>TRANSIENT TOPOLOGY / COMPOSITION STUDY</p></div></div>
+        <div class="header-actions"><span class="research-note"><i></i>手写研究样本 · 尚未接入 AI</span><button id="exhibit-button" class="quiet-button" type="button">展示模式 <span>↗</span></button></div>
+      </header>
+      <main class="workspace">
+        <section class="stage" aria-label="作品大画布">
+          <div class="stage-heading"><span id="view-label">系统 / SYSTEM</span><span id="stage-note">个体在关系中持续变化</span></div>
+          <div id="world-canvas" class="world-canvas" role="img" aria-label="由独立的轨道、折返和成膜作品组成的动态图形系统"></div>
+          <div class="stage-index" aria-hidden="true"><span>FIG. 01</span><span>个体 / 关系 / 余迹</span></div>
+          <div class="stage-bottom"><div class="stage-numbers"><span><b id="active-count">0</b>运行</span><span><b id="link-count">0</b>关系</span><span><b id="archive-count">0</b>归档</span></div><div class="stage-tools"><button id="pause-button" class="quiet-button" type="button" aria-pressed="false">暂停</button><button id="mode-button" class="quiet-button" type="button">独立观看</button></div></div>
+        </section>
+        <aside class="inspector" aria-label="作品实验台">
+          <div class="inspector-heading"><h2>个体档案</h2><span id="selected-id">—</span></div>
+          <label class="sr-only" for="work-select">选择已有作品</label><select id="work-select" aria-label="选择已有作品"></select>
+          <div class="preview-wrap"><div id="preview-canvas" role="img" aria-label="所选作品的独立原始小样"></div><span class="preview-label">独立原始小样</span></div>
+          <div class="specimen-info"><div><h3 id="selected-title">正在初始化</h3><span id="selected-phase" class="phase-label">—</span></div><p id="selected-description">建立作品实例与固定画布之间的关系。</p></div>
+          <div class="record-line"><span>种子 <b id="selected-seed">—</b></span><button id="source-button" class="text-button" type="button" aria-expanded="false">查看类代码 ↗</button></div>
+          <div id="source-panel" class="source-panel" hidden><pre><code id="source-code"></code></pre></div>
+          <div class="insert-section"><div class="section-heading"><h3>加入一个个体</h3><span>研究类 / 03</span></div><div class="type-options" role="group" aria-label="选择作品类"><button type="button" data-kind="orbit" aria-pressed="true"><span>01</span>轨道</button><button type="button" data-kind="traverse" aria-pressed="false"><span>02</span>折返</button><button type="button" data-kind="membrane" aria-pressed="false"><span>03</span>成膜</button></div><button id="add-button" class="primary-button" type="button">接入系统 <span>＋</span></button></div>
+          <div class="selected-actions"><button id="retire-button" type="button">解体并回收</button><button id="export-specimen" type="button">导出小样记录</button></div>
+          <div class="persistence"><button id="save-button" type="button">保存世界</button><button id="restore-button" type="button">恢复</button><button id="export-world" type="button">导出</button><label class="import-label">导入<input id="import-world" type="file" accept="application/json,.json" /></label></div>
+          <p class="lab-footnote">同一份类代码 · 独立运行 / 系统编排<br /><span id="world-rule">手写研究样本 · 12 位常驻，后来者触发解体。</span></p>
+        </aside>
+      </main>
+      <footer class="status-bar"><span id="status" role="status" aria-live="polite">正在建立系统…</span><span id="runtime-status">LOCAL / PROTOCOL 01</span></footer>
+    </div>
+    <button id="leave-exhibit" class="leave-exhibit" type="button" hidden>返回实验台 <span>Esc</span></button>
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,26 @@
+{
+  "name": "transient-topology",
+  "version": "0.1.0",
+  "description": "A three-screen installation that turns facial geometry into a changing network of machines, light and sound.",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server/index.js --dev",
+    "start": "node server/index.js",
+    "build": "vite build",
+    "build:quota": "node scripts/build-quota.mjs",
+    "preview": "PORT=18131 node server/index.js",
+    "test": "node --test tests/*.test.js",
+    "test:benchmark": "node --test benchmark/*.test.mjs",
+    "bench": "node benchmark/run.mjs",
+    "bench:report": "node benchmark/report.mjs"
+  },
+  "dependencies": {
+    "p5": "2.3.3"
+  },
+  "devDependencies": {
+    "quickjs-emscripten": "0.32.0",
+    "vite": "8.3.0"
+  }
+}

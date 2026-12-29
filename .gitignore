@@ -1,26 +1,63 @@
-.env
-.venv/
-__pycache__/
-*.pyc
-*.pyo
+# Keep the publication limited to the software and its public documentation.
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/package.json
+!/package-lock.json
+!/vite.config.js
+!/a.html
+!/admin.html
+!/b.html
+!/c.html
+!/c-light.html
+!/composition.html
+!/formation.html
+!/index.html
+!/light-suite.html
+!/specimens.html
+!/study.html
+!/benchmark/
+!/native/
+!/scripts/
+!/server/
+!/shared/
+!/src/
+!/tests/
+!/docs/
+/docs/*
+!/docs/INSTALLATION.md
+!/docs/THIRD_PARTY.md
+/benchmark/*.md
+/src/mirror/README.md
+/src/runtime/README.md
 
-# CrewAI（本仓库已不用；若本地再跑 crewai 也不会误提交）
-.crewai_storage/
+# Include the installation's own assets and the licensed MediaPipe runtime.
+!/public/
+/public/*
+!/public/recording.html
+!/public/mirror-runtime/
+/public/mirror-runtime/ort/
+!/public/audio/
+/public/audio/*
+!/public/audio/contacts.js
+!/public/audio/topology-*.wav
+/public/audio/topology-bed.wav
+!/public/emoji/
+/public/emoji/*
+!/public/emoji/NOTICE.txt
+!/public/assets/
+/public/assets/*
+!/public/assets/mediapipe-tasks/
+/public/assets/mediapipe-tasks/models/
 
-# Runtime artifacts (regenerated on each server start)
-iterations/
-state.json
-iteration_log.json
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS
+node_modules/
+dist/
 .DS_Store
-Thumbs.db
-
-# 本地展陈/演示页，不纳入版本库
-social.html
+artifacts/
+*.log
+data/
+.env*
+*.pem
+*.key
+__pycache__/

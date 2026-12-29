@@ -1,0 +1,29 @@
+/* Shared material and typography for 观察 / 议论 / 生成 / 总控. */
+:root {
+  --font-body: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", sans-serif;
+  --font-code: "SFMono-Regular", Menlo, Consolas, monospace;
+  --paper: #f2efe7;
+  --white: #ffffff;
+  --surface: #fafaf7;
+  --surface-raised: #f9f8f2;
+  --surface-chat: #f0f1ee;
+  --surface-avatar: #e7eae2;
+  --ink: #303833;
+  --ink-soft: #5d685e;
+  --ink-muted: #7e877e;
+  --ink-faint: #a0a79b;
+  --line: #dce0d7;
+  --line-soft: #eceee7;
+  --accent: #52694f;
+  --accent-strong: #425b43;
+  --accent-wash: #e3eadc;
+  --chat-green: #a8e77a;
+  --warning: #966f54;
+  --error: #8d5c50;
+  --mirror-dark: #01040a;
+  --art-background: #000000;
+  --radius: 5px;
+  font-family: var(--font-body);
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+}

@@ -1,0 +1,71 @@
+@import "../exhibition/visual.css";
+
+/* Keep the conversation's white/grey/green hierarchy; technical cards and
+   sample marks share C's neutral white-line material. */
+:root{--surface:#fafafa;--surface-raised:#fafafa;--surface-chat:#f0f0f0;--surface-avatar:#ececec;--ink:#303030;--ink-soft:#5c5c5c;--ink-muted:#7e7e7e;--ink-faint:#a0a0a0;--line:#dcdcdc;--line-soft:#ededed}
+
+.chat-emoji{display:inline-block;width:1.25em;height:1.25em;overflow:hidden;text-indent:200%;white-space:nowrap;vertical-align:-.24em;margin:0 .07em;background-repeat:no-repeat;background-size:1131.25% 1028.125%;color:transparent}
+
+:root{color:var(--ink);background:var(--white)}*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;cursor:none}body{display:flex;justify-content:center}.chat-screen{position:relative;width:min(100%,75dvh);height:100dvh;background:var(--white);overflow:hidden}.chat-header{height:84px;padding:17px 23px;display:flex;gap:17px;align-items:center;border-bottom:1px solid var(--line-soft);background:var(--surface);position:relative;z-index:2}.back-mark{font-size:26px;color:var(--ink-soft)}.chat-header h1{font-size:19px;font-weight:560;margin:0;letter-spacing:.03em}.chat-header h1 span{font-size:16px;color:var(--ink-muted);font-weight:400}.chat-header p{font-size:11px;color:var(--ink-muted);margin:6px 0 0;letter-spacing:.1em}.group-dots{margin-left:auto;font-size:15px;letter-spacing:2px}.chat-viewport{position:absolute;top:85px;bottom:31px;left:0;right:0;overflow:hidden;mask-image:linear-gradient(to bottom,transparent,#000 12px)}.messages{position:absolute;bottom:20px;left:22px;right:22px;display:flex;flex-direction:column;gap:19px}.message{display:flex;align-items:flex-start;gap:10px;flex:none;animation:arrive .45s ease-out both}.message.self{flex-direction:row-reverse}.avatar{width:35px;height:35px;border-radius:var(--radius);flex:none;display:grid;place-items:center;background:var(--surface-avatar);color:var(--ink-soft);font-size:15px;border:1px solid var(--line)}.self .avatar{background:var(--accent-wash);color:var(--accent-strong)}.message-main{max-width:calc(100% - 57px);min-width:0}.sender{font-size:11px;color:var(--ink-muted);margin:0 0 6px 3px;letter-spacing:.08em}.self .sender{text-align:right;margin-right:3px}.bubble{position:relative;background:var(--surface-chat);border-radius:var(--radius);padding:12px 14px;font-size:16px;line-height:1.65;overflow-wrap:anywhere;white-space:pre-wrap}.bubble:before{content:"";position:absolute;left:-5px;top:12px;width:10px;height:10px;background:inherit;transform:rotate(45deg)}.self .bubble{background:var(--chat-green)}.self .bubble:before{left:auto;right:-5px}.caption{font-size:10px;letter-spacing:.05em;color:var(--ink-muted);margin:7px 2px 0;line-height:1.5}.photo{display:block;width:min(240px,48dvh);max-width:100%;height:auto;aspect-ratio:4/3;max-height:32dvh;object-fit:contain;border-radius:var(--radius);background:var(--surface-chat)}.code-bubble{padding:12px 13px;white-space:normal}.code-bubble pre{font-family:var(--font-code);font-size:11px;line-height:1.65;margin:0;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--ink-soft);tab-size:2}.code-label{font-size:10px;color:var(--ink-muted);margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--line);letter-spacing:.05em}.art-bubble{padding:0;background:var(--paper);overflow:hidden;border:1px solid var(--line)}.art-bubble:before{display:none}.art-bubble canvas{display:block}.art-label{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:9px 11px;color:var(--ink-muted);font-size:10px;letter-spacing:.06em;gap:12px}.data-grid{font-size:12px;line-height:1.9;display:grid;grid-template-columns:auto auto;column-gap:20px}.data-grid span:nth-child(2n){text-align:right;font-variant-numeric:tabular-nums;font-family:var(--font-code)}.empty-chat{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:var(--ink-faint);font-size:12px;letter-spacing:.15em}.quiet-line{height:32px;width:1px;background:var(--line);justify-self:center;margin-bottom:20px}.chat-footer{height:31px;position:absolute;bottom:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:0 23px;color:var(--ink-faint);font-size:9px;letter-spacing:.1em;border-top:1px solid var(--line-soft);background:var(--white)}.stamp{font-size:10px;color:var(--ink-faint);text-align:center;margin:2px 0;letter-spacing:.08em}.error-text{color:var(--error)}.rehearsal{color:var(--warning)}@keyframes arrive{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}@media(min-height:1000px){.bubble{font-size:19px}.code-bubble pre{font-size:13px}.avatar{width:40px;height:40px}.message{gap:12px}.sender{font-size:12px}.messages{gap:23px}}@media(max-width:420px){.chat-header{height:71px;padding:14px 15px}.chat-viewport{top:72px}.messages{left:13px;right:13px;gap:14px}.bubble{font-size:14px;padding:10px 12px}.code-bubble pre{font-size:10px}.avatar{width:31px;height:31px;font-size:13px}.message-main{max-width:calc(100% - 43px)}}
+
+[hidden]{display:none!important}
+
+.sender{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.self .sender{justify-content:flex-end}
+.message-time{font-size:inherit;font-weight:400;font-variant-numeric:tabular-nums;letter-spacing:0;white-space:nowrap;opacity:.8}
+
+.code-bubble,.data-bubble{border:1px solid var(--line)}
+.code-bubble pre{color:#454545}
+.code-label,.art-label{font-family:var(--font-code);font-size:10px;letter-spacing:.03em}
+/* Stage names change during formation. Keep that change inside one fixed
+   line so the bottom-anchored sample cannot move into the viewport mask. */
+.art-label{height:35px;min-height:35px;align-items:center;white-space:nowrap}
+.art-label>span:first-child{flex:0 0 auto}
+.art-label>span:last-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:right}
+.data-grid span:nth-child(2n-1){color:var(--ink-muted)}
+.data-grid span:nth-child(2n){color:var(--ink);letter-spacing:.02em}
+.bubble.art-bubble{padding:0;background:var(--art-background);color:#d0d0d0;border-color:#303030}.art-bubble .art-label{color:#a7a7a7;border-color:#303030}
+/* Fit the available portrait column and leave room for the header and caption.
+   Auto height preserves a square when the message column limits its width. */
+.art-bubble canvas{background:var(--art-background);width:min(420px,calc(75dvh - 110px),calc(100dvh - 250px));height:auto;max-width:100%;aspect-ratio:1}
+.observation-label{display:flex;align-items:center;gap:5px;color:var(--ink-muted);font-size:10px;letter-spacing:.04em;margin-top:4px}.observation-label canvas{width:29px;height:26px}.revision-bubble{border-left:2px solid #8a8a8a}
+
+/* Attachments interrupt the small, ordinary bubbles. Keep the whole specimen
+   inside the portrait viewport so its real presentation receipt stays valid. */
+.message[data-kind="code"],.message[data-kind="image"],.message[data-kind="artwork"]{margin-top:9px;margin-bottom:7px}
+.message[data-kind="code"] .message-main,.message[data-kind="image"] .message-main,.message[data-kind="artwork"] .message-main{max-width:calc(100% - 45px)}
+.photo{width:auto;height:auto;max-width:min(100%,300px);max-height:38dvh}
+.code-bubble{padding:14px 13px;background:#f1f1f1}
+.code-bubble pre{line-height:1.5;font-size:11px;letter-spacing:-.015em}
+.code-bubble .host-label{margin-top:15px;padding-top:10px;border-top:1px solid var(--line);border-bottom:0;padding-bottom:0}
+.code-bubble .host-source{font-size:10px;color:#717171}
+.caption{letter-spacing:.02em}
+@media(max-width:420px){
+  .message[data-kind="code"] .message-main,.message[data-kind="image"] .message-main,.message[data-kind="artwork"] .message-main{max-width:calc(100% - 41px)}
+  .code-bubble pre{font-size:10px}.code-bubble .host-source{font-size:9px}
+}
+
+/* Portrait exhibition panel. Scale the reading surface with the column,
+   reserving headroom for the sender, caption and preview receipt. */
+@media (orientation: portrait) {
+  .chat-screen { container-type: inline-size; }
+  .message .bubble { font-size: clamp(16px, 3.3cqw, 34px); line-height: 1.48; }
+  .sender { font-size: clamp(12px, 2cqw, 21px); }
+  .data-grid { font-size: clamp(13px, 2.55cqw, 26px); }
+  .code-bubble pre { font-size: clamp(11px, 2cqw, 20px); }
+  .art-bubble canvas {
+    width: min(71cqw, calc(100dvh - 250px));
+    max-width: 100%;
+  }
+  .art-label { font-size: clamp(10px, 1.75cqw, 16px); }
+}
+
+/* The ruling belongs to the same conversation as the specimen code. */
+.message[data-kind="quota"] .message-main{max-width:calc(100% - 46px)}
+.quota-bubble{font-variant-numeric:tabular-nums}
+.quota-bubble .code-label{font-size:clamp(11px,2.2vw,18px)}
+.quota-bubble pre{font-size:clamp(10px,2.45vw,20px);line-height:1.45}
+.quota-inputs,.quota-share{font-size:.82em;line-height:1.55;color:var(--ink-soft);white-space:pre-line}
+.quota-bubble pre+.quota-inputs{border-top:1px solid var(--line);margin-top:10px;padding-top:9px}
+.quota-share{white-space:pre-wrap}
+.quota-verdict{display:block;margin-top:6px;font-weight:600;font-size:.94em}

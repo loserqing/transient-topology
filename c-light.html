@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080909"><title>暂态拓扑 · 光的试演</title></head>
+<body>
+  <header class="interface"><div class="identity"><span class="eyebrow">TRANSIENT TOPOLOGY / STUDY 02</span><h1>暂态拓扑 <span>光的试演</span></h1></div><div class="source">C 屏独立 Demo<span>合成五官 · 预设编排</span></div></header>
+  <main><div id="world" aria-label="白色机械拓扑动态画布"></div><div id="loading" role="status">正在装配结构</div></main>
+  <div class="scene-note interface"><div><span class="status-dot"></span><span id="event-label" aria-live="polite">机构运行</span><span id="event-detail">白光沿实际连接传递</span></div><span id="scene-count"></span></div>
+  <footer class="interface"><div class="styles" role="group" aria-label="画面样式"><button data-look="original" aria-pressed="false"><i class="swatch original"></i>原版配色</button><button data-look="white" aria-pressed="false"><i class="swatch white"></i>纯白线光</button><button data-look="field" aria-pressed="true"><i class="swatch field"></i>故障错切</button><button data-look="exposure" aria-pressed="false"><i class="swatch white"></i>阈值显影</button></div>
+    <div class="actions"><label>构件<select id="population" aria-label="构件数量"><option>6</option><option>12</option><option selected>18</option></select></label><button id="cycle">演示一次更替</button><button id="sound" aria-pressed="false">声音：关</button><button id="pause" aria-pressed="false">暂停</button><button id="stage" title="H 键显示或隐藏界面">纯画面 ↗</button></div>
+  </footer>
+  <aside class="footnote interface"><span id="trial-note">局部显色与偶发色场穿插在运行中；结构重组有更完整的故障段。约每 30 秒更替一次。</span><span id="stats"></span></aside>
+  <button id="leave-stage" aria-label="退出纯画面">↙ 返回对照</button>
+  <script type="module" src="/src/c-light-demo.js"></script>
+</body></html>

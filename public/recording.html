@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>暂态拓扑 · 三屏录制</title>
+<style>
+  html, body { margin:0; width:100%; height:100%; background:black; overflow:hidden; cursor:none }
+  main { width:100%; height:100%; display:grid; grid-template-columns:27fr 20fr 53fr; grid-template-rows:100%; background:black }
+  iframe { display:block; border:0; width:100%; height:100%; min-width:0; min-height:0; pointer-events:none }
+</style>
+</head>
+<body>
+<main>
+  <iframe title="观察" src="/a.html" allow="camera"></iframe>
+  <iframe title="议论" src="/b.html"></iframe>
+  <iframe title="生成" src="/c.html"></iframe>
+</main>
+<script>
+  function fullscreen() {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen().catch(() => {});
+  }
+  addEventListener('click', fullscreen);
+  addEventListener('keydown', event => {
+    if (event.code === 'KeyF' && !event.metaKey && !event.ctrlKey) fullscreen();
+  });
+</script>
+</body>
+</html>

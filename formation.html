@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080a0b"><title>暂态拓扑 · 从轮廓到构形</title></head>
+<body>
+  <header><a href="/admin.html">暂态拓扑 <span>TRANSIENT TOPOLOGY</span></a><span>观测的转译 / 02</span></header>
+  <main><section class="visual"><canvas id="formation" width="580" height="580" aria-label="面部轮廓到最终拓扑小样的动态转译"></canvas></section>
+    <section class="copy"><p class="eyebrow">FROM OBSERVATION TO STRUCTURE</p><h1>从轮廓到构形</h1><p class="source" id="source">读取最近一次已生成的小样…</p>
+      <ol><li>取出这一帧的面部轮廓</li><li>归一化，保留宽高关系</li><li>叠入选定的结构规则</li><li>定标、装配，开始机械运动</li></ol>
+      <div class="stage"><span id="phase">正在读取</span><p id="detail" role="status">使用 B 屏相同的转译动画。</p><progress id="progress" max="4.8" value="0" aria-label="转译进度"></progress></div>
+      <div class="actions"><button id="replay" disabled>重播转换</button><button id="latest">读取最新小样</button></div>
+      <p class="note">轮廓改变比例和节点偏移；连接、机构与颜色来自构形规则。轮廓点与作品节点并非一一对应。</p>
+      <p class="note">只重放已经生成的本地数据，不采集新画面，不调用模型，不向 C 添加作品。</p>
+    </section></main>
+  <script type="module" src="/src/formation-study.js"></script>
+</body></html>

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#000000"><title>暂态拓扑 · 构图排练</title></head>
+<body>
+  <header><div><h1>暂态拓扑</h1><span>TRANSIENT TOPOLOGY</span></div><p>2D 构图排练 <i></i> 合成完整五官 · 预设编排 · 不调用模型</p></header>
+  <main>
+    <section class="specimen"><div class="section-label"><span>01 / 独立小样</span><span id="specimen-id"></span></div>
+      <canvas id="specimen" width="580" height="580" aria-label="接入前独立运动的小样"></canvas>
+      <div class="specimen-copy"><h2 id="specimen-title"></h2><p id="formation"></p></div>
+      <div class="rule"><span>编排意图</span><strong id="proposal"></strong><p id="consequence"></p></div>
+      <div class="progress"><div id="progress"></div></div><p id="phase" aria-live="polite"></p>
+      <details><summary>查看这件小样的结构程序</summary><pre id="program"></pre></details>
+    </section>
+    <section class="composition"><div class="section-label"><span>02 / 接入整体</span><span id="world-count"></span></div><div id="world" aria-label="现有C屏绘制程序运行的二维机械构图"></div><div class="legend"><span><i class="point"></i>运行许可沿实际连接传递</span><span>安装位置固定 · 受控机构依次推进</span></div></section>
+  </main>
+  <footer><div class="controls"><label>初始数量 <select id="population"><option value="1">1</option><option value="6" selected>6</option><option value="12">12</option><option value="18">18</option></select></label><label>下一件 <select id="arrangement"><option value="bridge">桥接</option><option value="cluster">联结</option><option value="independent">独立</option></select></label><button id="next">换一个小样</button><button id="pause">暂停</button></div><span id="stats"></span></footer>
+  <script type="module" src="/src/composition-study.js"></script>
+</body></html>
